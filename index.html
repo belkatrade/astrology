@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Звёздные разборы: заказать</title>
+<meta name="claude:search" content="Лендинг астрологического YouTube-канала: четыре варианта личного разбора (прогноз на неделю, на месяц, на 2027 год и полный разбор с натальной картой и совместимостью), анкета с датой, временем и местом рождения и переход к оплате. Ночное небо, золотое колесо зодиака, светящиеся планеты и мигающие молнии, тёмные плашки с золотой рамкой и заглавные надписи. Похоже на страницу продаж онлайн-услуг астролога.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+/* VOICE: громко и празднично, как обложки канала
+   IDEA: актуальный разбор по звёздам на тёмной плашке с золотой рамкой
+   PICTURE: ночное небо, золотое колесо зодиака, светящиеся планеты, бьющие молнии
+   COLOUR+TYPE: почти чёрный, золото с градиентом, красная метка; Oswald заглавными + Manrope
+   LAYOUT: шапка, герой-небо, тарифы, шаги, анкета, вопросы, подвал */
+:root{color-scheme:dark;--bg:#07060f;--panel:#110e0bd9;--line:#d9a43a66;--gold:#f2c14e;--gold2:#ffe7a3;--red:#e23a3f;--ink:#fff8ea;--mute:#c9bfa8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1.05;text-transform:uppercase;text-wrap:balance;margin:0;letter-spacing:.01em}
+.au{background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,#c98a22);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(32px,4.6vw,50px)}
+a{color:var(--gold)}
+.band{position:relative;padding:clamp(44px,6vw,90px) max(5vw,16px)}.wrap{position:relative;max-width:1180px;margin:0 auto}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:3px 14px;font:600 13px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:#0009}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:12px;background:linear-gradient(180deg,#ffe08a,#e0a530);color:#1d1203;text-decoration:none;border:0;font:600 18px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;box-shadow:0 0 24px #f2c14e55}
+.btn.ghost{background:#0008;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:0 0 0 1px #0008,0 20px 60px #0009}
+.small{font-size:13px;color:var(--mute)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:#07060fe6;backdrop-filter:blur(10px);border-bottom:1px solid #d9a43a33}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font:700 22px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;margin-inline-end:auto}
+nav .links{display:flex;gap:20px;flex-wrap:wrap}nav .links a{color:var(--mute);text-decoration:none;font-weight:500}nav .links a:hover{color:var(--gold)}
+nav .btn{min-height:42px;padding:0 18px;font-size:16px}
+@media(max-width:720px){nav .links{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo au" href="#top" id="brand">Звёздные разборы</a>
+  <div class="links"><a href="#why">Что вы узнаете</a><a href="#plans">Тарифы</a><a href="#how">Как это работает</a><a href="#faq">Вопросы</a></div>
+  <a class="btn" href="#order">Заказать</a>
+</div></nav>
+
+<style>
+.hero{overflow:hidden;background:radial-gradient(90% 70% at 50% 18%,#1f2f63 0%,#0d1638 42%,#060914 88%);min-height:min(92vh,860px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(40px,5.8vw,68px);margin-top:16px}
+.hero h1 span{display:block}
+.hero .lead{font-size:18px;color:var(--mute);max-width:32em;margin:18px 0 28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.trust div{padding:10px 16px;font-size:14px;color:var(--mute)}
+.trust b{display:block;font:600 24px Oswald,sans-serif}
+.sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.flash{position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 50% at 70% 10%,#cfd8ff,#cfd8ff00 70%);opacity:0;animation:flash 7s infinite;mix-blend-mode:screen}
+.art{width:100%;aspect-ratio:1;max-width:620px;justify-self:center;overflow:visible}
+.spin{transform-origin:300px 300px;animation:spin 200s linear infinite}
+.spinr{transform-origin:300px 300px;animation:spin 140s linear infinite reverse}
+.float{animation:float 6s ease-in-out infinite}.float.b{animation-duration:8s;animation-delay:-3s}.float.c{animation-duration:7s;animation-delay:-1.5s}
+.bolt{opacity:0;animation:bolt 7s infinite}.bolt.b2{animation-delay:2.6s;animation-duration:9s}.bolt.b3{animation-delay:4.8s;animation-duration:11s}
+.twinkle{animation:tw 3s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes tw{50%{opacity:.25}}
+@keyframes bolt{0%,88%,100%{opacity:0}89%{opacity:1}90%{opacity:.15}91.5%{opacity:1}93%{opacity:.4}95%{opacity:0}}
+@keyframes flash{0%,88%,100%{opacity:0}89%{opacity:.55}90%{opacity:.05}91.5%{opacity:.4}95%{opacity:0}}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}.art{max-width:420px;order:-1;margin-bottom:-10px}}
+</style>
+<header class="hero band" id="top">
+  <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+  <div class="flash" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="badge" id="heroBadge">Личные разборы · 2027</span>
+      <h1><span>Что звёзды готовят</span><span class="au">именно вам в 2027</span></h1>
+      <p class="lead">В видео я говорю про ваш знак, а в личном разборе — про вас: по дате, времени и месту рождения. Узнайте свои денежные месяцы, дни для любви и опасные даты 2027 года раньше, чем они наступят.</p>
+      <div class="cta"><a class="btn" href="#plans">Узнать свой прогноз</a></div>
+      <div class="trust" id="trust"></div>
+    </div>
+    <svg class="art" viewBox="0 0 600 600" role="img" aria-label="Золотое колесо зодиака среди планет и молний">
+      <defs>
+        <radialGradient id="neb" cx="50%" cy="50%"><stop offset="0" stop-color="#6b3fa0" stop-opacity=".55"/><stop offset=".6" stop-color="#2b1c4f" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".45" stop-color="#f2c14e"/><stop offset="1" stop-color="#9c6410"/></linearGradient>
+        <radialGradient id="sun" cx="40%" cy="35%"><stop offset="0" stop-color="#fffbe6"/><stop offset=".35" stop-color="#ffd76a"/><stop offset="1" stop-color="#c47a12"/></radialGradient>
+        <radialGradient id="sat" cx="35%" cy="30%"><stop offset="0" stop-color="#fff1c9"/><stop offset=".5" stop-color="#d9a45a"/><stop offset="1" stop-color="#5a3510"/></radialGradient>
+        <radialGradient id="mars" cx="35%" cy="30%"><stop offset="0" stop-color="#ffb08a"/><stop offset=".55" stop-color="#d1442c"/><stop offset="1" stop-color="#3d0c08"/></radialGradient>
+        <radialGradient id="nep" cx="35%" cy="30%"><stop offset="0" stop-color="#d6e4ff"/><stop offset=".5" stop-color="#5b6fe0"/><stop offset="1" stop-color="#160f4a"/></radialGradient>
+        <radialGradient id="moon" cx="35%" cy="30%"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#cfc8d8"/><stop offset="1" stop-color="#4a4458"/></radialGradient>
+        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="bglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      
+      <!-- молнии -->
+      <g stroke-linejoin="round" stroke-linecap="round" fill="none"><g class="bolt"><path filter="url(#bglow)" stroke="#e9eeff" stroke-width="4" d="M120 -10 L150 70 L128 82 L172 160 L150 168 L205 245 M150 70 L105 120 M172 160 L215 175"/></g><g class="bolt b2"><path filter="url(#bglow)" stroke="#fff3c4" stroke-width="4" d="M520 -10 L490 60 L515 70 L470 150 L495 158 L440 225 M490 60 L540 105 M470 150 L430 140"/></g><g class="bolt b3"><path filter="url(#bglow)" stroke="#e9eeff" stroke-width="3" d="M330 -10 L318 40 L338 48 L305 110 M318 40 L290 70"/></g></g>
+      <!-- орбиты -->
+      <ellipse cx="300" cy="300" rx="285" ry="110" fill="none" stroke="#f2c14e44" stroke-dasharray="3 7" transform="rotate(-18 300 300)"/>
+      <!-- колесо -->
+      <g class="spin" id="zod"></g>
+      <g class="spinr" id="inner"></g>
+      <circle cx="300" cy="300" r="62" fill="url(#sun)" filter="url(#glow)"/>
+      <circle cx="300" cy="300" r="62" fill="none" stroke="#fff3c4" stroke-opacity=".6"/>
+      <!-- планеты -->
+      <g class="float"><g filter="url(#glow)">
+        <ellipse cx="92" cy="150" rx="78" ry="20" fill="none" stroke="#e8c27a" stroke-width="7" stroke-opacity=".45" transform="rotate(-20 92 150)"/>
+        <circle cx="92" cy="150" r="44" fill="url(#sat)"/>
+        <path d="M18 172 A78 20 -20 0 0 166 128" fill="none" stroke="#ffe3a0" stroke-width="7" transform="rotate(0)"/>
+      </g></g>
+      <g class="float b" filter="url(#glow)"><circle cx="520" cy="470" r="52" fill="url(#nep)"/><path d="M474 455q46 -12 92 0M470 478q50 -10 100 2" stroke="#ffffff33" stroke-width="5" fill="none"/></g>
+      <g class="float c" filter="url(#glow)"><circle cx="545" cy="215" r="24" fill="url(#mars)"/></g>
+      <g class="float b" filter="url(#glow)"><circle cx="78" cy="480" r="30" fill="url(#moon)"/><circle cx="70" cy="474" r="5" fill="#9f97ad66"/><circle cx="88" cy="490" r="7" fill="#9f97ad55"/></g>
+      <g class="float c"><circle cx="200" cy="560" r="12" fill="url(#gold)" filter="url(#glow)"/></g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:32px}
+.why .panel{padding:22px}.why h3{font-size:22px;margin:10px 0 6px}.why p{margin:0;color:var(--mute)}
+.why svg{width:40px;height:40px}
+.vs{margin-top:28px;padding:22px 26px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.vs h3{font-size:20px;margin-bottom:8px}.vs ul{margin:0;padding-inline-start:18px;color:var(--mute)}
+.vs .yes h3{color:var(--gold)}
+@media(max-width:640px){.vs{grid-template-columns:1fr}}
+</style>
+<section class="band" id="why"><div class="wrap">
+  <div class="head"><span class="badge">Что покажет разбор</span><h2>Разбор конкретно <span class="au">о вас</span></h2></div>
+  <div class="why">
+    <div class="panel"><svg viewBox="0 0 40 40" fill="none" stroke="#f2c14e" stroke-width="2"><circle cx="20" cy="20" r="15"/><path d="M20 11v18M15 15h7a3 3 0 0 1 0 6h-5a3 3 0 0 0 0 6h8"/></svg><h3>Когда придут деньги</h3><p>Месяцы для повышения, сделок и новых доходов — и когда лучше не рисковать.</p></div>
+    <div class="panel"><svg viewBox="0 0 40 40" fill="none" stroke="#e23a3f" stroke-width="2"><path d="M20 33S6 24 6 14a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 10-14 19-14 19z"/></svg><h3>Где ждать любовь</h3><p>Дни для свиданий, признаний и важных разговоров с партнёром.</p></div>
+    <div class="panel"><svg viewBox="0 0 40 40" fill="none" stroke="#f2c14e" stroke-width="2"><path d="M22 3 10 22h9l-3 15 14-21h-9z"/></svg><h3>Какие дни опасны</h3><p>Периоды, когда лучше не подписывать, не переезжать и не выяснять отношения.</p></div>
+    <div class="panel"><svg viewBox="0 0 40 40" fill="none" stroke="#f2c14e" stroke-width="2"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="5"/><path d="M20 5v6M20 29v6M5 20h6M29 20h6"/></svg><h3>Кто вы на самом деле</h3><p>Ваши таланты, слабые места и то, что мешает получить желаемое.</p></div>
+  </div>
+  <div class="vs panel">
+    <div><h3>Общий прогноз по знаку</h3><ul><li>один на миллионы людей</li><li>не учитывает время и место рождения</li><li>даты «примерно для всех»</li></ul></div>
+    <div class="yes"><h3>Ваш личный разбор</h3><ul><li>построен только по вашим данным</li><li>точные даты именно для вас</li><li>ответ на ваш личный вопрос</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.offer{margin-top:0;padding:18px 24px;display:flex;gap:16px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-color:var(--red);box-shadow:0 0 40px #e23a3f33}
+.offer b{font:600 20px Oswald,sans-serif;text-transform:uppercase}
+.timer{display:flex;gap:8px}.timer div{background:#000b;border:1px solid var(--line);border-radius:10px;padding:6px 10px;text-align:center;min-width:58px}
+.timer span{display:block;font:700 26px Oswald,sans-serif;color:var(--gold);line-height:1.1}.timer small{font-size:12px;color:var(--mute)}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px;align-items:stretch}
+@media(max-width:1120px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.svc{grid-template-columns:1fr}}
+.card .old{color:var(--mute);text-decoration:line-through;font-size:18px;margin-inline-start:8px}
+.card .per{font-size:14px;color:var(--mute)}
+.card .pdf{display:flex;gap:10px;align-items:center;background:#f2c14e14;border:1px solid #f2c14e44;border-radius:10px;padding:8px 12px;font-size:15px}.card .pdf svg{width:22px;height:22px;flex:none}.card .pdf b{color:var(--gold)}
+.card .for{color:var(--mute);margin:0;font-size:15px}
+.card li.no{opacity:.4}.card li.no::before{content:"✕";color:var(--mute)}
+.card.hit{transform:scale(1.03)}
+@media(max-width:1120px){.card.hit{transform:none}}
+.guar{margin-top:28px;padding:22px 26px;display:flex;gap:18px;align-items:center}
+.guar svg{width:52px;height:52px;flex:none}.guar p{margin:4px 0 0;color:var(--mute)}
+.card{padding:22px;display:flex;flex-direction:column;gap:12px;position:relative}
+.card .badge{align-self:flex-start;font-size:12px}
+.card h3{font-size:26px}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.card li{display:flex;gap:8px;padding:5px 9px;line-height:1.4;background:#ffffff08;border-radius:8px;color:var(--ink);font-size:14px}
+.card li::before{content:"✦";color:var(--gold)}
+.card .meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.card .price{font:700 34px Oswald,sans-serif;white-space:nowrap}
+.card .btn{width:100%}
+.card.hit{border-color:var(--gold);box-shadow:0 0 40px #f2c14e33}
+.hot{position:absolute;top:-12px;right:18px;background:var(--red);color:#fff;font:600 13px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:4px 12px;border-radius:8px;box-shadow:0 0 18px #e23a3f88}
+.head{display:grid;gap:14px;justify-items:start}
+</style>
+<section class="band" id="plans"><div class="wrap">
+  <div class="offer panel" id="offer"><div><b class="au" id="offerTitle"></b><div class="small" id="offerText"></div></div><div class="timer" id="timer"></div></div>
+  <div class="head"><span class="badge">Выберите свой разбор</span><h2>Четыре варианта — <span class="au">ваш личный прогноз</span></h2></div>
+  <div class="svc" id="svc"></div>
+  <div class="guar panel"><svg viewBox="0 0 52 52" fill="none" stroke="#f2c14e" stroke-width="2.5"><path d="M26 4 8 11v13c0 12 8 20 18 24 10-4 18-12 18-24V11z"/><path d="m17 26 6 6 12-13"/></svg>
+    <div><b style="font:600 20px Oswald,sans-serif;text-transform:uppercase">Без риска</b><p>Пока я не начала работу над разбором, вы можете отменить заказ и получить деньги обратно полностью.</p></div></div>
+</div></section>
+
+<style>
+#how{background:linear-gradient(180deg,var(--bg),#0d1430 50%,var(--bg))}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:32px}
+.step{padding:22px}.step h3{font-size:22px;margin:12px 0 6px}.step p{color:var(--mute);margin:0}
+.step svg{width:44px;height:44px}
+</style>
+<section class="band" id="how"><div class="wrap">
+  <div class="head"><span class="badge">Всё просто</span><h2>Как это <span class="au">работает</span></h2></div>
+  <div class="steps">
+    <div class="step panel"><svg viewBox="0 0 46 46" fill="none" stroke="#f2c14e" stroke-width="2"><rect x="8" y="6" width="30" height="34" rx="4"/><path d="M15 16h16M15 23h16M15 30h10"/></svg><h3>Подаёте анкету</h3><p>Дата, время и город рождения, а также вопрос, который вас волнует.</p></div>
+    <div class="step panel"><svg viewBox="0 0 46 46" fill="none" stroke="#f2c14e" stroke-width="2"><rect x="5" y="12" width="36" height="24" rx="4"/><path d="M5 19h36M11 29h8"/></svg><h3>Оплачиваете онлайн</h3><p>Картой на защищённой странице платёжного сервиса. Данные карты я не вижу.</p></div>
+    <div class="step panel"><svg viewBox="0 0 46 46" fill="none" stroke="#f2c14e" stroke-width="2"><circle cx="23" cy="23" r="17"/><path d="M23 13v10l7 5"/></svg><h3>Я готовлю разбор</h3><p>Строю карту и делаю разбор в срок, указанный у тарифа. Если чего-то не хватит — напишу.</p></div>
+    <div class="step panel"><svg viewBox="0 0 46 46" fill="none" stroke="#f2c14e" stroke-width="2"><path d="M24 4 14 26h9l-3 16 12-24h-9z"/></svg><h3>Получаете прогноз</h3><p>Готовый PDF-файл формата A4 на почту или в Telegram — как вам удобнее.</p></div>
+  </div>
+</div></section>
+
+<style>
+.order{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;margin-top:32px;align-items:start}
+form{display:grid;gap:16px;padding:clamp(18px,3vw,30px)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Manrope,sans-serif;color:var(--ink);background:#000a;border:1px solid #d9a43a55;border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+input:disabled{opacity:.4}
+textarea{min-height:110px;resize:vertical}
+input[type=checkbox]{width:20px;height:20px;min-height:0;accent-color:var(--gold);flex:none}
+.chk{display:flex;gap:10px;align-items:center;font-weight:400}
+.err{color:#ff8a7a;font-size:14px;min-height:1em}
+.sum{position:sticky;top:90px;padding:26px}
+.sum h3{font-size:24px;margin:10px 0 6px}
+.sum .total{font:700 42px Oswald,sans-serif;white-space:nowrap}
+.sum dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0;font-size:14px}
+.sum dt{color:var(--mute)}.sum dd{margin:0;overflow-wrap:anywhere}
+.done{display:none;gap:12px;margin-top:10px}.done.on{display:grid}
+.done pre{white-space:pre-wrap;background:#000a;border:1px solid #d9a43a33;border-radius:10px;padding:14px;font-size:13px;margin:0}
+@media(max-width:840px){.order{grid-template-columns:1fr}.sum{position:static}}
+</style>
+<section class="band" id="order"><div class="wrap">
+  <div class="head"><span class="badge">Анкета для разбора</span><h2>Оформить <span class="au">заказ</span></h2></div>
+  <div class="order">
+    <form id="f" class="panel" novalidate>
+      <label>Вариант разбора<select id="service" required></select></label>
+      <div class="row">
+        <label>Ваше имя<input id="name" autocomplete="name" required></label>
+        <label>Email для результата<input id="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="row">
+        <label>Дата рождения<input id="bdate" type="date" required></label>
+        <label>Время рождения<input id="btime" type="time"></label>
+      </div>
+      <label class="chk"><input type="checkbox" id="notime"> Не знаю точное время рождения</label>
+      <label>Город и страна рождения<input id="bplace" placeholder="Например, с. Солодча, Волгоградская обл." required></label>
+      <div id="partner" hidden>
+        <p class="small" style="margin:0 0 10px">Данные второй половинки — для совместимости (можно не заполнять)</p>
+        <div class="row">
+          <label>Имя партнёра<input id="pname"></label>
+          <label>Дата рождения партнёра<input id="pdate" type="date"></label>
+        </div>
+        <div class="row" style="margin-top:16px">
+          <label>Время рождения партнёра<input id="ptime" type="time"></label>
+          <label>Город рождения партнёра<input id="pplace"></label>
+        </div>
+      </div>
+      <label>Telegram (необязательно)<input id="tg" placeholder="@username"></label>
+      <label>Ваш вопрос к звёздам<textarea id="q" placeholder="Например: деньги, переезд, отношения"></textarea></label>
+      <label class="chk"><input type="checkbox" id="agree" required> <span>Согласна(ен) с <a href="#" id="ofertaLink">офертой</a> и обработкой персональных данных</span></label>
+      <div class="err" id="err" role="alert"></div>
+      <button class="btn" type="submit">Перейти к оплате</button>
+      <p class="small" style="margin:0">Деньги можно вернуть, пока я не начала работу над разбором.</p>
+      <p class="small" style="margin:0">Астрологический разбор — консультация для самопознания. Он не заменяет медицинскую, юридическую или финансовую помощь.</p>
+    </form>
+    <aside class="sum panel" aria-live="polite">
+      <span class="badge" id="sumBadge"></span>
+      <h3 id="sumName"></h3>
+      <div class="small" id="sumTerm"></div>
+      <dl id="sumDl"></dl>
+      <div class="total au" id="sumPrice"></div>
+      <div class="done" id="done">
+        <p style="margin:0">Анкета заполнена. Оплатите разбор — после оплаты я свяжусь с вами по email.</p>
+        <a class="btn" id="payBtn" href="#" target="_blank" rel="noopener">Оплатить</a>
+        <a class="btn ghost" id="tgBtn" href="#" target="_blank" rel="noopener">Отправить данные в Telegram</a>
+        <button class="btn ghost" type="button" id="copyBtn">Скопировать заявку</button>
+        <pre id="orderText"></pre>
+      </div>
+    </aside>
+  </div>
+</div></section>
+
+<style>
+.faq{max-width:840px;margin-top:28px;padding:6px 24px}
+details{border-bottom:1px solid #d9a43a33}details:last-child{border:0}
+summary{cursor:pointer;font:600 20px Oswald,sans-serif;text-transform:uppercase;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold)}details[open] summary::after{content:"−"}
+details p{color:var(--mute);margin:0 0 16px}
+</style>
+<section class="band" id="faq"><div class="wrap">
+  <div class="head"><span class="badge">Вопросы</span><h2>Частые <span class="au">вопросы</span></h2></div>
+  <div class="faq panel" id="faqList"></div>
+</div></section>
+
+<style>
+.final{text-align:center;overflow:hidden;background:radial-gradient(60% 80% at 50% 0%,#1f2f63,#0d1638 45%,var(--bg) 85%)}
+.final h2{font-size:clamp(34px,5vw,58px)}.final p{color:var(--mute);max-width:36em;margin:16px auto 26px;font-size:18px}
+</style>
+<section class="band final">
+  <div class="flash" aria-hidden="true" style="animation-delay:3s"></div>
+  <div class="wrap"><h2>Ваш 2027 уже расписан звёздами.<br><span class="au">Узнайте его первой</span></h2>
+  <p>Пока другие читают общий гороскоп, вы будете знать свои даты заранее. Заполнение анкеты занимает 2 минуты.</p>
+  <a class="btn" href="#plans">Выбрать вариант</a></div>
+</section>
+
+<style>
+footer{padding:36px max(5vw,16px);border-top:1px solid #d9a43a33}
+footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+footer a{color:var(--mute)}
+</style>
+<footer><div class="wrap">
+  <div><div class="au" style="font:700 20px Oswald,sans-serif;text-transform:uppercase" id="brand2"></div><div class="small" id="legal"></div></div>
+  <div style="display:flex;gap:18px;flex-wrap:wrap"><a id="ofertaF" href="#">Оферта</a><a id="privF" href="#">Политика конфиденциальности</a></div>
+</div></footer>
+
+<style>
+.doc{position:fixed;inset:0;z-index:50;background:#060914f2;backdrop-filter:blur(6px);overflow-y:auto;display:none;padding:clamp(16px,4vw,48px) max(4vw,12px)}
+.doc:target{display:block}
+.doc article{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,44px);background:#0e0c14;border:1px solid var(--line);border-radius:18px}
+.doc h2{font-size:clamp(26px,3.6vw,38px);margin:6px 0 4px}
+.doc h3{font-size:19px;margin:28px 0 8px;color:var(--gold)}
+.doc p,.doc li{color:#e8e0cc;font-size:15.5px}
+.doc ol,.doc ul{padding-inline-start:22px}
+.doc .x{position:sticky;top:0;float:right;margin:-6px -6px 0 12px;min-height:44px;padding:0 18px;font-size:15px}
+.doc .req{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:6px 16px;background:#000a;border:1px solid #d9a43a33;border-radius:12px;padding:16px;font-size:15px}
+.doc .req dt{color:var(--mute)}.doc .req dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:560px){.doc .req{grid-template-columns:1fr}.doc .req dd{margin-bottom:6px}}
+</style>
+
+<section class="doc" id="oferta" aria-label="Публичная оферта"><article>
+  <a class="btn ghost x" href="#plans">Закрыть ✕</a>
+  <span class="badge">Редакция от <span data-f="date"></span></span>
+  <h2>Публичная оферта на оказание информационно-консультационных услуг</h2>
+  <p><span data-f="name"></span> (<span data-f="status"></span>, ИНН <span data-f="inn"></span>), далее — «Исполнитель», предлагает любому физическому лицу, далее — «Заказчик», заключить договор на оказание услуг на условиях ниже. Договор считается заключённым с момента оплаты услуги (акцепт оферты в соответствии со ст. 437 и п. 3 ст. 438 Гражданского кодекса РФ).</p>
+
+  <h3>1. Предмет договора</h3>
+  <ol>
+    <li>Исполнитель по заданию Заказчика составляет индивидуальный астрологический разбор (далее — «Разбор») по выбранному тарифу на основе данных, указанных Заказчиком в анкете на сайте.</li>
+    <li>Перечень тарифов, состав, объём, срок подготовки и стоимость указаны на сайте на момент оплаты и являются неотъемлемой частью оферты.</li>
+    <li>Разбор передаётся в виде PDF-файла формата A4 на адрес электронной почты, указанный Заказчиком, и по желанию Заказчика — в Telegram.</li>
+    <li>Услуги носят информационно-консультационный характер и предназначены для самопознания. Разбор отражает интерпретацию Исполнителя в рамках астрологической традиции, не является научным прогнозом и не гарантирует наступления каких-либо событий или результатов.</li>
+    <li>Разбор не является медицинской, психологической, юридической или финансовой консультацией и не заменяет обращение к профильным специалистам. Решения на основе Разбора Заказчик принимает самостоятельно.</li>
+  </ol>
+
+  <h3>2. Порядок заказа и оплаты</h3>
+  <ol>
+    <li>Заказчик выбирает тариф, заполняет анкету и оплачивает услугу через платёжный сервис, ссылка на который размещена на сайте.</li>
+    <li>Оплата производится в рублях в размере 100% стоимости тарифа. Обязанность по оплате считается исполненной с момента поступления денежных средств Исполнителю.</li>
+    <li>Исполнитель направляет Заказчику кассовый чек в электронном виде в порядке, предусмотренном законодательством РФ.</li>
+  </ol>
+
+  <h3>3. Сроки и порядок оказания услуг</h3>
+  <ol>
+    <li>Срок подготовки Разбора указан в описании тарифа и исчисляется с момента оплаты и получения от Заказчика всех необходимых данных.</li>
+    <li>Если данных недостаточно или они противоречивы, Исполнитель связывается с Заказчиком. Срок подготовки продлевается на время, необходимое для уточнения данных.</li>
+    <li>Услуга считается оказанной в момент отправки PDF-файла на указанный Заказчиком адрес электронной почты.</li>
+    <li>Если Заказчик не знает точное время рождения, Разбор составляется на полдень, а выводы, зависящие от времени рождения, носят приблизительный характер. Это не является недостатком услуги.</li>
+  </ol>
+
+  <h3>4. Права и обязанности сторон</h3>
+  <ol>
+    <li>Заказчик обязуется указать достоверные данные. Исполнитель не несёт ответственности за выводы, сделанные на основании неверных данных.</li>
+    <li>Указывая данные другого человека (например, партнёра), Заказчик подтверждает, что получил его согласие на передачу этих данных Исполнителю.</li>
+    <li>Исполнитель обязуется подготовить Разбор лично, в срок и в объёме, указанных в тарифе.</li>
+    <li>Разбор предназначен для личного использования Заказчиком. Публикация, продажа или иное распространение Разбора без согласия Исполнителя не допускаются.</li>
+  </ol>
+
+  <h3>5. Отказ от услуги и возврат денежных средств</h3>
+  <ol>
+    <li>Заказчик вправе отказаться от услуги в любое время до её оказания, направив заявление на адрес <span data-f="email"></span>.</li>
+    <li>Если Исполнитель ещё не приступил к подготовке Разбора, денежные средства возвращаются полностью.</li>
+    <li>Если подготовка уже начата, Заказчику возвращается стоимость за вычетом фактически понесённых Исполнителем расходов (ст. 32 Закона РФ «О защите прав потребителей»).</li>
+    <li>Возврат производится в течение 10 дней с даты получения заявления тем же способом, которым была произведена оплата.</li>
+  </ol>
+
+  <h3>6. Ответственность</h3>
+  <ol>
+    <li>Стороны несут ответственность в соответствии с законодательством РФ.</li>
+    <li>Исполнитель не несёт ответственности за невозможность получения Разбора по причинам на стороне Заказчика: неверно указанный email, переполненный почтовый ящик, попадание письма в спам.</li>
+  </ol>
+
+  <h3>7. Прочие условия</h3>
+  <ol>
+    <li>Персональные данные Заказчика обрабатываются в соответствии с <a href="#privacy">Политикой конфиденциальности</a>.</li>
+    <li>Исполнитель вправе изменять оферту. Новая редакция действует с момента публикации на сайте и не распространяется на уже оплаченные заказы.</li>
+    <li>Споры решаются путём переговоров, а при недостижении согласия — в порядке, установленном законодательством РФ.</li>
+  </ol>
+
+  <h3>8. Реквизиты Исполнителя</h3>
+  <dl class="req" id="reqO"></dl>
+</article></section>
+
+<section class="doc" id="privacy" aria-label="Политика конфиденциальности"><article>
+  <a class="btn ghost x" href="#order">Закрыть ✕</a>
+  <span class="badge">Редакция от <span data-f="date"></span></span>
+  <h2>Политика в отношении обработки персональных данных</h2>
+  <p>Настоящая Политика составлена в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных» и определяет порядок обработки персональных данных пользователей сайта <span data-f="site"></span> (далее — «Сайт»).</p>
+
+  <h3>1. Оператор</h3>
+  <p>Оператор персональных данных — <span data-f="name"></span> (<span data-f="status"></span>, ИНН <span data-f="inn"></span>). Контакт для обращений: <span data-f="email"></span>.</p>
+
+  <h3>2. Какие данные обрабатываются</h3>
+  <ul>
+    <li>имя;</li>
+    <li>адрес электронной почты;</li>
+    <li>дата, время и место рождения;</li>
+    <li>имя пользователя в Telegram (если указано);</li>
+    <li>текст вопроса, указанного в анкете;</li>
+    <li>данные другого лица (имя, дата, время и место рождения) — при заказе разбора совместимости;</li>
+    <li>сведения об оплате, которые передаёт платёжный сервис: сумма, дата, номер заказа. Данные банковской карты Оператор не получает и не хранит.</li>
+  </ul>
+
+  <h3>3. Цели обработки</h3>
+  <ul>
+    <li>заключение и исполнение договора на оказание услуг (составление и отправка разбора);</li>
+    <li>связь с пользователем по вопросам заказа;</li>
+    <li>выполнение требований законодательства, в том числе налогового (формирование чеков).</li>
+  </ul>
+  <p>Рекламные рассылки без отдельного согласия пользователя не производятся.</p>
+
+  <h3>4. Правовые основания</h3>
+  <p>Согласие пользователя, которое он даёт, отмечая соответствующее поле в анкете, а также необходимость исполнения договора, стороной которого является пользователь (п. 1 и 5 ч. 1 ст. 6 Закона № 152-ФЗ). Указывая данные другого лица, пользователь подтверждает, что получил его согласие на их передачу Оператору.</p>
+
+  <h3>5. Порядок обработки и хранения</h3>
+  <ul>
+    <li>Обработка включает сбор, запись, систематизацию, хранение, использование и удаление данных.</li>
+    <li>Данные хранятся не дольше, чем этого требуют цели обработки, но не более 1 года после оказания услуги, если более длительный срок не установлен законом. Сведения об оплате хранятся в сроки, установленные налоговым законодательством.</li>
+    <li>Оператор принимает необходимые меры для защиты данных от неправомерного доступа, изменения и распространения.</li>
+  </ul>
+
+  <h3>6. Передача третьим лицам</h3>
+  <p>Данные не продаются и не передаются третьим лицам, кроме случаев, необходимых для оказания услуги: платёжному сервису — для приёма оплаты, почтовому сервису — для отправки разбора, сервису Telegram — если пользователь сам выбрал этот способ связи, а также по требованию уполномоченных органов в случаях, предусмотренных законом.</p>
+
+  <h3>7. Права пользователя</h3>
+  <ul>
+    <li>получить сведения об обработке своих данных;</li>
+    <li>потребовать уточнения, блокирования или удаления данных;</li>
+    <li>отозвать согласие на обработку, направив письмо на <span data-f="email"></span>;</li>
+    <li>обжаловать действия Оператора в Роскомнадзоре или в суде.</li>
+  </ul>
+  <p>Оператор отвечает на обращения в течение 10 рабочих дней.</p>
+
+  <h3>8. Cookie и локальное хранение</h3>
+  <p>Сайт сохраняет черновик анкеты только в браузере пользователя, чтобы введённые данные не потерялись при перезагрузке страницы. Эти данные не передаются Оператору до отправки заказа, и их можно удалить, очистив данные сайта в браузере.</p>
+
+  <h3>9. Заключительные положения</h3>
+  <p>Оператор вправе изменять Политику. Новая редакция вступает в силу с момента публикации на Сайте. Актуальная версия всегда доступна по ссылке в подвале Сайта.</p>
+
+  <h3>Реквизиты оператора</h3>
+  <dl class="req" id="reqP"></dl>
+</article></section>
+
+<script>
+{
+/* ===== НАСТРОЙКИ: замените на свои ===== */
+const CONFIG={
+  brand:'Звёздные разборы',
+  telegram:'your_username',            // без @ — сюда приходят заявки
+  currency:'₽',
+  // Реквизиты для оферты и политики — заполните своими
+  seller:{
+    name:'[ФИО полностью]',          // ФИО полностью
+    status:'самозанятая, плательщик НПД',    // или: индивидуальный предприниматель, ОГРНИП …
+    inn:'[ИНН]',
+    email:'[ваш email]',
+    site:'[адрес сайта]',
+    city:'[город]'
+  },
+  docsDate:'10.12.2026',
+  formEndpoint:'',                     // необязательно: Formspree / Google Apps Script / вебхук
+  trust:[['PDF, A4','формат разбора']]
+};
+// Акция: срок и бонус. Чтобы убрать блок, поставьте deadline:''
+const OFFER={deadline:'',title:'Закажите до 31 декабря',text:'и получите в подарок календарь ваших удачных дней на январь 2027'};
+// Три варианта покупки. payLink — ссылка на оплату (Prodamus, ЮKassa, bePaid, Lava.top, Stripe Payment Link…)
+// oldPrice — зачёркнутая цена; указывайте только реальную прежнюю цену, иначе оставьте null
+const FEATURES=['Прогноз на ближайшую неделю','Прогноз на ближайший месяц','Удачные и опасные дни','Прогноз на весь 2027 год по месяцам','Денежные и любовные периоды года','Натальная карта: кто вы на самом деле','Совместимость с партнёром','Рекомендации на каждый месяц','Ответ на ваш личный вопрос'];
+const SERVICES=[
+  {id:'week',no:'Старт',name:'Прогноз на неделю',price:900,oldPrice:null,term:'1–2 дня',pages:'3–5',payLink:'https://example.com/pay/week',
+   for:'Попробовать и узнать, что ждёт вас в ближайшие 7 дней.',has:[0,2,8],per:''},
+  {id:'month',no:'Месяц',name:'Прогноз на месяц',price:1900,oldPrice:null,term:'3–4 дня',pages:'8–10',payLink:'https://example.com/pay/month',
+   for:'Спланировать ближайшие недели: деньги, встречи, важные решения.',has:[0,1,2,8],per:''},
+  {id:'year',no:'Хит 2027',name:'Прогноз на 2027 год',price:5900,oldPrice:null,term:'1–2 дня',pages:'20–25',hit:true,payLink:'https://example.com/pay/year',
+   for:'Пройти весь год с картой в руках: когда действовать, а когда переждать.',has:[0,1,2,3,4,7,8],per:'≈ 490 ₽ в месяц'},
+  {id:'full',no:'Максимум',name:'Полный разбор',price:9900,oldPrice:null,term:'3–4 дня',pages:'35–45',partner:'optional',payLink:'https://example.com/pay/full',
+   for:'Самый глубокий разбор: вы, ваш год и ваша пара.',has:[0,1,2,3,4,5,6,7,8],per:'выгоднее, чем по отдельности'}
+];
+const FAQ=[
+  ['Что, если я не знаю время рождения?','Отметьте это в анкете. Построю карту на полдень и укажу, какие выводы без точного времени менее надёжны.'],
+  ['Как я получу результат?','PDF-файл формата A4 придёт на email из анкеты, его удобно читать с телефона и распечатать. Если оставите Telegram — продублирую туда.'],
+  ['Можно ли вернуть деньги?','Если я ещё не начала работу над разбором, верну оплату полностью. Условия — в оферте.'],
+  ['Мои данные в безопасности?','Дата и место рождения нужны только для построения карты и не передаются третьим лицам. Оплата проходит на стороне платёжного сервиса.'],
+  ['Можно подарить разбор?','Да. Укажите данные того, кому дарите, а в вопросе напишите, что это подарок — пришлю красиво оформленный файл.']
+];
+/* ======================================== */
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>n.toLocaleString('ru-RU')+' '+CONFIG.currency;
+
+$('brand').textContent=$('brand2').textContent=CONFIG.brand;
+$('legal').textContent=CONFIG.seller.name+' · '+CONFIG.seller.status+' · ИНН '+CONFIG.seller.inn;
+$('ofertaLink').href=$('ofertaF').href='#oferta';$('privF').href='#privacy';
+{const S=CONFIG.seller,v={...S,date:CONFIG.docsDate};
+ document.querySelectorAll('[data-f]').forEach(e=>e.textContent=v[e.dataset.f]||'');
+ const rq=[['Исполнитель',S.name],['Статус',S.status],['ИНН',S.inn],['Город',S.city],['Email',S.email],['Сайт',S.site]].map(([k,x])=>`<dt>${esc(k)}</dt><dd>${esc(x)}</dd>`).join('');
+ $('reqO').innerHTML=rq;$('reqP').innerHTML=rq.replace('Исполнитель','Оператор');
+ const lock=()=>{document.body.style.overflow=/^#(oferta|privacy)$/.test(location.hash)?'hidden':''};addEventListener('hashchange',lock);lock();}
+$('trust').innerHTML=CONFIG.trust.map(([a,b])=>`<div class="panel"><b class="au">${esc(a)}</b>${esc(b)}</div>`).join('');
+
+// звёздное небо: луна, галактики, золотая пыль, мерцание
+{const cv=$('sky'),ctx=cv.getContext('2d'),R=Math.random,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ let W=0,H=0,bg,stars=[],flares=[],dust=[],raf=0,vis=true;
+ function init(){
+  const dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;if(!W||!H)return;
+  cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  const narrow=W<780,mx=narrow?W*.8:W*.5,my=narrow?H*.06:H*.16,mr=narrow?30:Math.min(62,W*.045);
+  // статичный слой: млечный путь, галактики, луна
+  bg=document.createElement('canvas');bg.width=W*dpr;bg.height=H*dpr;const b=bg.getContext('2d');b.setTransform(dpr,0,0,dpr,0,0);
+  for(let i=0;i<Math.round(W*H/900);i++){const t=R(),x=t*W,y=H*.85-t*H*.7+(R()-.5)*H*.35*(R()+R()-1);
+    b.fillStyle=`rgba(220,228,255,${(R()*.35+.05).toFixed(2)})`;b.fillRect(x,y,R()<.9?.8:1.4,R()<.9?.8:1.4)}
+  const band=b.createLinearGradient(0,H,W,0);band.addColorStop(.2,'rgba(80,110,200,0)');band.addColorStop(.5,'rgba(110,140,230,.10)');band.addColorStop(.8,'rgba(80,110,200,0)');b.fillStyle=band;b.fillRect(0,0,W,H);
+  for(let i=0;i<6;i++){const gx=R()*W,gy=R()*H,gr=12+R()*28,a=R()*Math.PI;b.save();b.translate(gx,gy);b.rotate(a);b.scale(1,.35+R()*.25);
+    const g=b.createRadialGradient(0,0,0,0,0,gr);g.addColorStop(0,'rgba(255,240,220,.55)');g.addColorStop(.25,'rgba(200,190,230,.22)');g.addColorStop(1,'rgba(120,130,200,0)');b.fillStyle=g;b.beginPath();b.arc(0,0,gr,0,7);b.fill();b.restore()}
+  let g=b.createRadialGradient(mx,my,mr*.8,mx,my,mr*5);g.addColorStop(0,'rgba(255,244,220,.55)');g.addColorStop(.3,'rgba(255,220,160,.16)');g.addColorStop(1,'rgba(255,210,140,0)');b.fillStyle=g;b.fillRect(0,0,W,H);
+  g=b.createRadialGradient(mx-mr*.3,my-mr*.3,mr*.1,mx,my,mr);g.addColorStop(0,'#ffffff');g.addColorStop(.7,'#ece8e0');g.addColorStop(1,'#cfc7bb');b.fillStyle=g;b.beginPath();b.arc(mx,my,mr,0,7);b.fill();
+  [[-.3,-.1,.22],[.25,.2,.28],[.05,-.4,.14],[-.15,.4,.16],[.4,-.25,.12]].forEach(([dx,dy,r])=>{b.fillStyle='rgba(160,150,140,.13)';b.beginPath();b.arc(mx+dx*mr,my+dy*mr,r*mr,0,7);b.fill()});
+  // мерцающие звёзды
+  stars=Array.from({length:Math.round(W*H/2200)},()=>({x:R()*W,y:R()*H,r:R()**3*1.6+.35,a:R()*.6+.35,s:.6+R()*2.2,p:R()*7,c:R()<.15?'255,225,160':R()<.3?'190,210,255':'255,255,255'}));
+  flares=Array.from({length:narrow?8:16},()=>({x:R()*W,y:R()*H,l:6+R()*14,s:.5+R()*1.5,p:R()*7,c:R()<.5?'255,226,160':'230,236,255'}));
+  // золотая пыль вокруг луны
+  dust=Array.from({length:narrow?90:170},()=>{const a=R()*7,d=mr*(1.2+(R()+R())*2.2);return{x:mx+Math.cos(a)*d,y:my+Math.sin(a)*d*1.15+mr*.6,r:.6+R()*1.8,s:1+R()*3,p:R()*7}});
+ }
+ function draw(t){
+  t/=1000;ctx.clearRect(0,0,W,H);if(bg)ctx.drawImage(bg,0,0,W,H);
+  for(const s of stars){const k=.5+.5*Math.sin(t*s.s+s.p);ctx.fillStyle=`rgba(${s.c},${(s.a*(.25+.75*k)).toFixed(3)})`;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,7);ctx.fill()}
+  for(const d of dust){const k=.5+.5*Math.sin(t*d.s+d.p);ctx.fillStyle=`rgba(255,${200+k*40|0},120,${(.25+.75*k).toFixed(3)})`;ctx.beginPath();ctx.arc(d.x,d.y,d.r*(.7+.5*k),0,7);ctx.fill()}
+  ctx.shadowBlur=0;
+  for(const f of flares){const k=.5+.5*Math.sin(t*f.s+f.p),l=f.l*(.4+.8*k);
+   const g=ctx.createRadialGradient(f.x,f.y,0,f.x,f.y,l*.5);g.addColorStop(0,`rgba(${f.c},${.9*k})`);g.addColorStop(1,`rgba(${f.c},0)`);ctx.fillStyle=g;ctx.beginPath();ctx.arc(f.x,f.y,l*.5,0,7);ctx.fill();
+   ctx.strokeStyle=`rgba(${f.c},${.75*k})`;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(f.x-l,f.y);ctx.lineTo(f.x+l,f.y);ctx.moveTo(f.x,f.y-l);ctx.lineTo(f.x,f.y+l);ctx.stroke()}
+ }
+ function loop(t){draw(t);raf=vis?requestAnimationFrame(loop):0}
+ const skyRO=new ResizeObserver(()=>{init();if(still||!vis)draw(0)});skyRO.observe(cv);
+ const skyIO=new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!still&&!raf)raf=requestAnimationFrame(loop)});skyIO.observe(cv);
+ init();if(still)draw(0);}
+
+// золотое колесо
+{const C=300,P=(r,a)=>[C+r*Math.cos(a),C+r*Math.sin(a)],rad=d=>d*Math.PI/180;
+ const signs='♈♉♊♋♌♍♎♏♐♑♒♓'.split('');
+ let z=`<circle cx="300" cy="300" r="215" fill="#0d0a18" fill-opacity=".85" stroke="url(#gold)" stroke-width="4"/><circle cx="300" cy="300" r="160" fill="none" stroke="url(#gold)" stroke-width="2"/><circle cx="300" cy="300" r="205" fill="none" stroke="#f2c14e55"/>`;
+ signs.forEach((g,i)=>{const a=rad(i*30-90),m=a+rad(15),[x1,y1]=P(160,a),[x2,y2]=P(215,a),[tx,ty]=P(187,m);
+   z+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#f2c14e88"/><text x="${tx}" y="${ty}" fill="url(#gold)" font-size="28" text-anchor="middle" dominant-baseline="central" transform="rotate(${i*30+15} ${tx} ${ty})">${g}︎</text>`;
+   for(let k=1;k<6;k++){const t=a+rad(k*5),[a1,b1]=P(208,t),[a2,b2]=P(215,t);z+=`<line x1="${a1}" y1="${b1}" x2="${a2}" y2="${b2}" stroke="#f2c14e66"/>`}});
+ $('zod').innerHTML=z;
+ let n=`<circle cx="300" cy="300" r="120" fill="none" stroke="#f2c14e44" stroke-dasharray="2 6"/>`;
+ const pl=[['☿',20],['♀',95],['♂',160],['♃',230],['♄',300]];
+ const pos=pl.map(([,d])=>P(120,rad(d)));
+ [[0,2],[1,3],[2,4],[0,3],[1,4]].forEach(([a,b])=>{n+=`<line x1="${pos[a][0]}" y1="${pos[a][1]}" x2="${pos[b][0]}" y2="${pos[b][1]}" stroke="${a===0?'#e23a3f99':'#f2c14e55'}"/>`});
+ n+=pl.map(([g],i)=>`<circle cx="${pos[i][0]}" cy="${pos[i][1]}" r="15" fill="#0d0a18" stroke="#f2c14e"/><text x="${pos[i][0]}" y="${pos[i][1]}" fill="#ffe7a3" font-size="17" text-anchor="middle" dominant-baseline="central">${g}︎</text>`).join('');
+ $('inner').innerHTML=n;}
+
+// тарифы
+$('svc').innerHTML=SERVICES.map(s=>`<article class="card panel${s.hit?' hit':''}">
+  ${s.hit?'<span class="hot">Выбирают чаще всего</span>':''}
+  <span class="badge">${esc(s.no)}</span>
+  <h3>${esc(s.name)}</h3><div class="pdf"><svg viewBox="0 0 24 24" fill="none" stroke="#f2c14e" stroke-width="1.8"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5"/></svg><span>PDF, A4 · <b>${esc(s.pages)}&nbsp;стр.</b></span></div><p class="for">${esc(s.for)}</p>
+  <ul>${FEATURES.map((f,i)=>`<li class="${s.has.includes(i)?'':'no'}">${esc(f)}</li>`).join('')}</ul>
+  <div class="meta"><span><span class="price au">${money(s.price)}</span>${s.oldPrice?`<span class="old">${money(s.oldPrice)}</span>`:''}</span><span class="small">Срок: ${esc(s.term)}</span></div>
+  ${s.per?`<div class="per">${esc(s.per)}</div>`:''}
+  <a class="btn${s.hit?'':' ghost'}" href="#order" data-pick="${esc(s.id)}">${s.hit?'Хочу свой 2027':'Выбрать'}</a></article>`).join('');
+// таймер акции
+{const end=OFFER.deadline?new Date(OFFER.deadline):null;
+ if(!end||end<new Date()){$('offer').remove()}else{
+  $('offerTitle').textContent=OFFER.title;$('offerText').textContent=OFFER.text;
+  const t=()=>{let d=Math.max(0,end-new Date());const u=[[Math.floor(d/864e5),'дней'],[Math.floor(d/36e5)%24,'часов'],[Math.floor(d/6e4)%60,'минут'],[Math.floor(d/1e3)%60,'секунд']];
+   $('timer').innerHTML=u.map(([v,l])=>`<div><span>${String(v).padStart(2,'0')}</span><small>${l}</small></div>`).join('')};
+  t();setInterval(t,1000)}}
+$('service').innerHTML=SERVICES.map(s=>`<option value="${esc(s.id)}">${esc(s.name)} — ${money(s.price)}</option>`).join('');
+$('svc').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(b){$('service').value=b.dataset.pick;upd()}});
+
+$('faqList').innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+
+// форма
+const F=['name','email','bdate','btime','bplace','pname','pdate','ptime','pplace','tg','q'];
+const cur=()=>SERVICES.find(s=>s.id===$('service').value)||SERVICES[0];
+const fmtD=v=>v?v.split('-').reverse().join('.'):'';
+function upd(){
+  const s=cur();$('partner').hidden=!s.partner;$('btime').disabled=$('notime').checked;
+  $('sumBadge').textContent=s.no;$('sumName').textContent=s.name;$('sumTerm').textContent='PDF, A4 · '+s.pages+' страниц · срок: '+s.term;$('sumPrice').textContent=money(s.price);
+  const rows=[['Имя',$('name').value],['Рождение',[fmtD($('bdate').value),$('notime').checked?'время неизвестно':$('btime').value].filter(Boolean).join(', ')],['Место',$('bplace').value]];
+  if(s.partner)rows.push(['Партнёр',[$('pname').value,fmtD($('pdate').value)].filter(Boolean).join(', ')]);
+  $('sumDl').innerHTML=rows.filter(r=>r[1]).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+  try{const d={};F.forEach(k=>d[k]=$(k).value);d.service=s.id;d.notime=$('notime').checked;localStorage.setItem('astroDraft',JSON.stringify(d))}catch(e){}
+}
+try{const d=JSON.parse(localStorage.getItem('astroDraft')||'null');if(d){F.forEach(k=>{if(d[k])$(k).value=d[k]});if(d.service)$('service').value=d.service;$('notime').checked=!!d.notime}}catch(e){}
+$('f').addEventListener('input',upd);upd();
+
+$('f').addEventListener('submit',async e=>{
+  e.preventDefault();const s=cur(),miss=[];
+  if(!$('name').value.trim())miss.push('имя');
+  if(!/^\S+@\S+\.\S+$/.test($('email').value))miss.push('email');
+  if(!$('bdate').value)miss.push('дату рождения');
+  if(!$('btime').value&&!$('notime').checked)miss.push('время рождения (или отметьте, что не знаете)');
+  if(!$('bplace').value.trim())miss.push('место рождения');
+  if(s.partner===true&&!$('pdate').value)miss.push('дату рождения партнёра');
+  if(!$('agree').checked)miss.push('согласие с офертой');
+  if(miss.length){$('err').textContent='Пожалуйста, укажите: '+miss.join(', ')+'.';return}
+  $('err').textContent='';
+  const id='SZ'+Date.now().toString(36).toUpperCase().slice(-6);
+  const lines=[`Заказ ${id}: ${s.name} — ${money(s.price)}`,`Имя: ${$('name').value}`,`Email: ${$('email').value}`,
+    `Рождение: ${fmtD($('bdate').value)} ${$('notime').checked?'(время неизвестно)':$('btime').value}`,`Место: ${$('bplace').value}`];
+  if(s.partner)lines.push(`Партнёр: ${$('pname').value} ${fmtD($('pdate').value)} ${$('ptime').value} ${$('pplace').value}`);
+  if($('tg').value)lines.push(`Telegram: ${$('tg').value}`);
+  if($('q').value)lines.push(`Вопрос: ${$('q').value}`);
+  const text=lines.join('\n');
+  $('orderText').textContent=text;
+  try{const pay=new URL(s.payLink);pay.searchParams.set('order_id',id);pay.searchParams.set('customer_email',$('email').value);$('payBtn').href=pay.toString()}catch(err){$('payBtn').href=s.payLink}
+  $('payBtn').textContent='Оплатить '+money(s.price);
+  $('tgBtn').href='https://t.me/'+CONFIG.telegram+'?text='+encodeURIComponent(text);
+  $('done').classList.add('on');
+  if(CONFIG.formEndpoint){try{await fetch(CONFIG.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({order:id,service:s.name,price:s.price,text})})}catch(err){}}
+  if(matchMedia('(max-width:840px)').matches)$('done').scrollIntoView({behavior:'smooth',block:'start'});
+});
+$('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('orderText').textContent);$('copyBtn').textContent='Скопировано'}catch(e){$('copyBtn').textContent='Выделите текст ниже и скопируйте'}});
+}
+</script>
+</body>
+</html>
